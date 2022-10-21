@@ -5,11 +5,13 @@ Inteligencia de Negocios
 Universidad de Los Andes 
 
 
-### Integrantes: 
-Julián David Saenz (jd.saenz1519) 
-Juan Diego Barrios (jd.barriosc) 
-Alejandro Ahogado Prieto (a.ahogado) 
+Integrantes: 
 
+* Julián David Saenz (jd.saenz1519) 
+* Juan Diego Barrios (jd.barriosc) 
+* Alejandro Ahogado Prieto (a.ahogado) 
+
+## Entregables
 * Notebook: https://github.com/AlejandroAhogado/Proyecto1BI/blob/main/proyecto_1_FINAL.ipynb
 * Informe: https://drive.google.com/file/d/1bFSsA8qPE58uwCIwLGj-3JBXhrRvZKwa/view?usp=sharing
 * Presentación: https://drive.google.com/file/d/1AuPbhUsza0wF3hUQAHlIljlQ_Tqlqkdr/view?usp=sharing
