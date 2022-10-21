@@ -1,8 +1,11 @@
-Informe Proyecto 1 
+# Informe Proyecto 1
+
 Inteligencia de Negocios 
+
 Universidad de Los Andes 
 
-Integrantes: 
+
+### Integrantes: 
 Julián David Saenz (jd.saenz1519) 
 Juan Diego Barrios (jd.barriosc) 
 Alejandro Ahogado Prieto (a.ahogado) 
