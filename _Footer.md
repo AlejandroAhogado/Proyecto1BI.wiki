@@ -13,6 +13,6 @@ Integrantes:
 
 ## Entregables
 * Notebook: https://github.com/AlejandroAhogado/Proyecto1BI/blob/main/proyecto_1_FINAL.ipynb
-* Informe: https://drive.google.com/file/d/1bFSsA8qPE58uwCIwLGj-3JBXhrRvZKwa/view?usp=sharing
+* Informe: https://drive.google.com/file/d/1wz4jVT3YXsad-PTK4n9U0F5xKUNHvc_u/view?usp=sharing
 * Presentación: https://drive.google.com/file/d/1AuPbhUsza0wF3hUQAHlIljlQ_Tqlqkdr/view?usp=sharing
 * Video: https://drive.google.com/file/d/13z3ntORVLXMd2oRa2Sj98DIy8Xq1OWG5/view?usp=sharing
